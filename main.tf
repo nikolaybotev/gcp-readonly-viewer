@@ -12,3 +12,12 @@ resource "google_organization_iam_binding" "browser_role" {
     "user:${var.user_email}",
   ]
 }
+
+resource "google_organization_iam_binding" "viewer_role" {
+  org_id  = var.organization_id
+  role    = "roles/viewer"
+
+  members = [
+    "user:${var.user_email}",
+  ]
+}
