@@ -13,9 +13,9 @@ resource "google_organization_iam_binding" "browser_role" {
   ]
 }
 
-resource "google_organization_iam_binding" "reader_role" {
+resource "google_organization_iam_binding" "viewer_role" {
   org_id  = var.organization_id
-  role    = "roles/reader"
+  role    = "roles/viewer"
 
   members = [
     "user:${var.user_email}",
