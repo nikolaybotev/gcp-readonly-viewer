@@ -1,0 +1,9 @@
+# Copy this file to terraform.tfvars and fill in your values
+
+# Your Google Cloud Organization ID
+# You can find this in the Google Cloud Console under IAM & Admin > Organization
+# It should be a numeric ID (e.g., "123456789012")
+organization_id = "YOUR_ORGANIZATION_ID"
+
+# The email address of the user to assign the browser role to
+user_email = "user@example.com"
